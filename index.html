@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uz">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Interaktiv Quiz</title>
+		<link rel="stylesheet" href="style.css" />
+		<script src="script.js" defer type="module"></script>
+	</head>
+	<body>
+		<div id="quiz" class="card">
+			<div id="savol-matni">Savol yuklanmoqda...</div>
+			<div id="variantlar"></div>
+
+			<div class="controls">
+				<button id="prev-btn">Oldingi</button>
+				<button id="action-btn" class="skip-style">O'tkazib yuborish</button>
+			</div>
+		</div>
+
+		<div id="natija-ekrani" class="card" style="display: none">
+			<h2>Bo'lim yakunlandi</h2>
+			<div class="result-box">
+				<p id="ball"></p>
+			</div>
+			<button id="next-section-btn" class="next-style">Keyingi 10 ta savol</button>
+		</div>
+	</body>
+</html>
